@@ -1,0 +1,19 @@
+tests/conftest.py
+  s_5125ee8e9ee892::t_7d0c431ea189ee 10,17-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fd0f4ddc496b23b0cad2d686294421eeab750d4b",
+  "prompts": {},
+  "sessions": {
+    "s_5125ee8e9ee892": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258ee-c613-7492-bcc6-9b80d066f477",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    }
+  }
+}
