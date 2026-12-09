@@ -1,0 +1,70 @@
+tests/models/test_logits_to_keep.py
+  s_65f35289cd5857::t_34d8369ad1b779 160
+src/torchturbo/models/bailing_moe_v3_vl/modeling_bailing_moe_v3_vl.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 67-68,247,249,2751,2836-2840,2842-2843
+tests/engine/backends/fsdp2/test_weight_saver.py
+  s_65f35289cd5857::t_1d5cca02dd91b6 22,131
+  s_65f35289cd5857::t_26cfd9789e7b59 133,149-161
+src/torchturbo/models/bailing_moe_v3_vl/configuration_bailing_moe_v3_vl.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 114
+src/torchturbo/models/bailing_moe_v3_vl/model.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 86-87
+  s_65f35289cd5857::t_334196ed53cbfb 88
+src/torchturbo/models/weight_converter.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 55-58
+  s_65f35289cd5857::t_d34d7437cd3be0 59
+src/torchturbo/models/bailing_hybrid/modeling_bailing_moe_v3.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 54,131-153,1345-1346,1384,1418-1425,1546-1555,1633,1703-1708,1721,1739-1744
+tests/models/test_packed_ulysses_distributed.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 19,158-173,175-177,179-181,184-250,264,270,279-280,283
+  s_65f35289cd5857::t_34d8369ad1b779 174,178,182-183
+src/torchturbo/engine/backends/fsdp2/checkpoint/weight_saver.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 540-547
+tests/models/bailing_hybrid/test_packed_attention_mask.py
+  s_65f35289cd5857::t_34d8369ad1b779 83,147
+tests/conftest.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 1-18
+src/torchturbo/models/bailing_hybrid/model.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 8,20-46,55-58,71-80
+  s_65f35289cd5857::t_b01a51a7c162b8 81
+tests/models/bailing_hybrid/test_chunked_loss_contract.py
+  s_65f35289cd5857::t_1d5cca02dd91b6 43
+src/torchturbo/models/base.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 41-44
+tests/adapters/rl/test_sp_ce.py
+  s_65f35289cd5857::t_34d8369ad1b779 3,8-13,16-22
+src/torchturbo/engine/backends/fsdp2/backend.py
+  s_65f35289cd5857::t_1d5cca02dd91b6 1959
+src/torchturbo/adapters/rl/mtp.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 97
+src/torchturbo/models/bailing_hybrid/configuration_bailing_moe_v3.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 68
+src/torchturbo/models/modules/mtp.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 1-52
+tests/adapters/rl/test_mtp.py
+  s_65f35289cd5857::t_34d8369ad1b779 4,7-31
+tests/models/bailing_moe_v3_vl/test_model.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 6-7,795-811,813-854
+  s_65f35289cd5857::t_34d8369ad1b779 812
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7630df1b5b36e5e179783387ef18cd972f7eb7d0",
+  "prompts": {},
+  "sessions": {
+    "s_65f35289cd5857": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e31-3c3e-7ad1-9b27-fed98288c1e9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1d5cca02dd91b6": 65,
+    "t_34d8369ad1b779": 65,
+    "t_79ed5ea6d4d2fe": 65
+  }
+}
