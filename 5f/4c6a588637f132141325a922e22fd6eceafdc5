@@ -1,0 +1,45 @@
+src/torchturbo/models/bailing_hybrid/configuration_bailing_moe_v3.py
+  s_5125ee8e9ee892::t_1936cb7175d8bf 68,86
+tests/engine/backends/fsdp2/test_weight_saver.py
+  s_5125ee8e9ee892::t_1936cb7175d8bf 149-161
+tests/models/bailing_hybrid/test_chunked_loss_contract.py
+  s_5125ee8e9ee892::t_1936cb7175d8bf 44
+  s_5125ee8e9ee892::t_c15d98388772d9 49
+  s_5125ee8e9ee892::t_3b405ce78266a7 9
+tests/models/test_logits_to_keep.py
+  s_5125ee8e9ee892::t_c15d98388772d9 70-73
+  s_5125ee8e9ee892::t_1936cb7175d8bf 65,164
+tests/models/test_packed_ulysses_distributed.py
+  s_5125ee8e9ee892::t_1936cb7175d8bf 19,158-250,264,270,279-280,283
+src/torchturbo/models/bailing_hybrid/model.py
+  s_5125ee8e9ee892::t_1936cb7175d8bf 10,24-50,59-62,75-81,83-84
+  s_5125ee8e9ee892::t_efc596719bed96 1-2,11-12,82,93-94,97-101
+  s_5125ee8e9ee892::t_af2794f1c2ec04 85
+src/torchturbo/models/bailing_hybrid/mtp.py
+  s_5125ee8e9ee892::t_c15d98388772d9 63-66,68,101-105,121,242,247
+  s_5125ee8e9ee892::t_efc596719bed96 1-62,67,69-100,106-120,122-241,243-246,248-313
+tests/models/bailing_hybrid/test_packed_attention_mask.py
+  s_5125ee8e9ee892::t_1936cb7175d8bf 146
+  s_5125ee8e9ee892::t_c15d98388772d9 160-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5f4c6a588637f132141325a922e22fd6eceafdc5",
+  "prompts": {},
+  "sessions": {
+    "s_5125ee8e9ee892": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258ee-c613-7492-bcc6-9b80d066f477",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1936cb7175d8bf": 10,
+    "t_c15d98388772d9": 10,
+    "t_efc596719bed96": 10
+  }
+}
