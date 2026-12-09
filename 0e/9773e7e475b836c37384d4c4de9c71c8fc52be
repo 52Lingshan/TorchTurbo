@@ -1,0 +1,19 @@
+src/torchturbo/models/bailing_hybrid/mtp.py
+  s_5125ee8e9ee892::t_ad4ed3f6b98c78 22,164-175,177,193-194,199-200,202-204,206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0e9773e7e475b836c37384d4c4de9c71c8fc52be",
+  "prompts": {},
+  "sessions": {
+    "s_5125ee8e9ee892": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258ee-c613-7492-bcc6-9b80d066f477",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    }
+  }
+}
