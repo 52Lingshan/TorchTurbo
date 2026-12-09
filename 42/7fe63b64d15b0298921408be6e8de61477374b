@@ -1,0 +1,59 @@
+src/torchturbo/models/modules/loss/chunk_loss.py
+  s_5125ee8e9ee892::t_34db07f730e8d4 27,38-46,48,98-99,130,170-171,179,192,197-202,224-225,227-231,234-235,314
+src/torchturbo/engine/backends/fsdp2/checkpoint/weight_saver.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 548-555
+src/torchturbo/adapters/rl/packed.py
+  s_5125ee8e9ee892::t_34db07f730e8d4 8-13,97-158
+src/torchturbo/models/weight_converter.py
+  s_65f35289cd5857::t_d34d7437cd3be0 59
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 55-58
+tests/adapters/rl/test_sp_ce.py
+  s_65f35289cd5857::t_34d8369ad1b779 3-22
+  s_5125ee8e9ee892::t_c7a64da0d4e5bf 1-2
+tests/adapters/rl/test_mtp.py
+  s_65f35289cd5857::t_34d8369ad1b779 4-31
+  s_5125ee8e9ee892::t_434874f56637cf 1-3
+src/torchturbo/models/base.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 41-44
+src/torchturbo/models/modules/mtp.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 1-31
+tests/conftest.py
+  s_65f35289cd5857::t_79ed5ea6d4d2fe 1-18
+tests/engine/backends/fsdp2/test_weight_saver.py
+  s_65f35289cd5857::t_26cfd9789e7b59 133
+  s_65f35289cd5857::t_1d5cca02dd91b6 22,131
+src/torchturbo/engine/backends/fsdp2/backend.py
+  s_65f35289cd5857::t_1d5cca02dd91b6 1959
+  s_5125ee8e9ee892::t_da5338ff1098b3 1958,1960,1973
+src/torchturbo/adapters/rl/__init__.py
+  s_5125ee8e9ee892::t_3f8254b3b1fc56 3-4,6,15-17
+src/torchturbo/adapters/rl/mtp.py
+  s_5125ee8e9ee892::t_e39de62028f6ea 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "427fe63b64d15b0298921408be6e8de61477374b",
+  "prompts": {},
+  "sessions": {
+    "s_5125ee8e9ee892": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258ee-c613-7492-bcc6-9b80d066f477",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    },
+    "s_65f35289cd5857": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e31-3c3e-7ad1-9b27-fed98288c1e9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_34db07f730e8d4": 10
+  }
+}
