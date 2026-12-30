@@ -1,0 +1,24 @@
+src/torchturbo/models/bailing_moe_v3_vl/model.py
+  s_62992a92e339c4::t_86b97d581c809b 40-42,98-101,107-109
+  s_62992a92e339c4::t_053267656cf0e7 3,5-6,11,36-39,43-50,92-97,102-106
+tests/unit_tests/models/bailing_moe_v3_vl/test_model.py
+  s_62992a92e339c4::t_470481e86d7cf7 738,764,768-770
+  s_62992a92e339c4::t_c2d1d81047aaba 678-679,729-737,739-763,765-767,771-774
+  s_62992a92e339c4::t_ddc879904e42f7 775-776
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "eeefac34a34c958b6eefa4a0693c7ee87dea462e",
+  "prompts": {},
+  "sessions": {
+    "s_62992a92e339c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ed8-1f91-7251-bde1-3c5f1ba4895b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    }
+  }
+}

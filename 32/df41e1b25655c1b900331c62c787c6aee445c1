@@ -1,0 +1,29 @@
+src/torchturbo/engine/backends/fsdp2/checkpoint/weight_saver.py
+  s_62992a92e339c4::t_3bc4359809f978 549-556
+tests/unit_tests/engine/backends/fsdp2/test_weight_saver.py
+  s_62992a92e339c4::t_3bc4359809f978 10,12-14,22,26,33-34,138-139,156-160,162-214
+  s_62992a92e339c4::t_2f9911e25a720d 161
+src/torchturbo/models/bailing_hybrid/model.py
+  s_62992a92e339c4::t_3bc4359809f978 24-38
+src/torchturbo/models/weight_converter.py
+  s_62992a92e339c4::t_3bc4359809f978 55-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "32df41e1b25655c1b900331c62c787c6aee445c1",
+  "prompts": {},
+  "sessions": {
+    "s_62992a92e339c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ed8-1f91-7251-bde1-3c5f1ba4895b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3bc4359809f978": 45
+  }
+}

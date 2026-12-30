@@ -1,0 +1,23 @@
+src/torchturbo/adapters/rl/__init__.py
+  s_62992a92e339c4::t_ee8ac6667e636d 3-4,6,15-17
+src/torchturbo/adapters/rl/mtp.py
+  s_62992a92e339c4::t_a4f3be504ea840 1-67
+src/torchturbo/adapters/rl/packed.py
+  s_62992a92e339c4::t_a7b28019f7dc33 8-13,97-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8d75ee0517ea4efcaa1e711ed79402c92f608447",
+  "prompts": {},
+  "sessions": {
+    "s_62992a92e339c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ed8-1f91-7251-bde1-3c5f1ba4895b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    }
+  }
+}

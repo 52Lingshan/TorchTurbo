@@ -1,0 +1,35 @@
+src/torchturbo/models/bailing_hybrid/mtp.py
+  s_62992a92e339c4::t_9564bb6bfeace4 26,32-33,35,44-45,47-48,76-87,89,120-122,130,142-152,192,204,242-295
+  s_62992a92e339c4::t_6cc44049d18661 1-25,27-31,34,36-43,46,49-75,88,90-119,123-129,131-141,153-191,193-203,205-241
+  s_62992a92e339c4::t_10b5c9182423e1 296-297
+src/torchturbo/models/bailing_hybrid/model.py
+  s_62992a92e339c4::t_9564bb6bfeace4 1-2,11-12,16-17,58-71,75
+  s_62992a92e339c4::t_94ae7fb319523c 72-74,76
+tests/unit_tests/models/test_packed_ulysses_distributed.py
+  s_62992a92e339c4::t_e8da71bab320cd 7,20-24,26-29,33-34,37-38,168-171,173-251,261,263-266,275-278,281
+  s_62992a92e339c4::t_4204c6ed97c2ec 172
+tests/unit_tests/models/bailing_hybrid/fixtures.py
+  s_62992a92e339c4::t_1c0b861c4857ea 1-15
+tests/unit_tests/models/bailing_hybrid/test_packed_attention_mask.py
+  s_62992a92e339c4::t_27dc07d81386fe 12-15,116,118,165,182-233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "f1f95024852c2a3d6768c9b99b5c43626730a801",
+  "prompts": {},
+  "sessions": {
+    "s_62992a92e339c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ed8-1f91-7251-bde1-3c5f1ba4895b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_470481e86d7cf7": 2,
+    "t_86b97d581c809b": 2
+  }
+}

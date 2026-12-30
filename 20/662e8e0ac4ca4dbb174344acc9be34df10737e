@@ -1,0 +1,30 @@
+src/torchturbo/models/modules/loss/chunk_loss.py
+  s_5125ee8e9ee892::t_34db07f730e8d4 41,43,174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "20662e8e0ac4ca4dbb174344acc9be34df10737e",
+  "prompts": {},
+  "sessions": {
+    "s_5125ee8e9ee892": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258ee-c613-7492-bcc6-9b80d066f477",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    },
+    "s_65f35289cd5857": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24e31-3c3e-7ad1-9b27-fed98288c1e9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_34db07f730e8d4": 10
+  }
+}
