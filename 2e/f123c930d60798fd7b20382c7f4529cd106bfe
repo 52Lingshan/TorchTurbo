@@ -1,0 +1,43 @@
+src/torchturbo/engine/backends/fsdp2/checkpoint/weight_saver.py
+  s_62992a92e339c4::t_3bc4359809f978 549-556
+tests/unit_tests/engine/backends/fsdp2/test_weight_saver.py
+  s_62992a92e339c4::t_3bc4359809f978 10,12-14,22,26,33-34,138-139,156-160,162-214
+  s_62992a92e339c4::t_2f9911e25a720d 161
+src/torchturbo/models/bailing_hybrid/model.py
+  s_62992a92e339c4::t_3bc4359809f978 24-38
+  s_62992a92e339c4::t_18d2a8d4938954 11,91,94-96
+  s_62992a92e339c4::t_57ea8569eeb5ac 16,75,82,85-86
+  s_62992a92e339c4::t_1773347ebc6d68 97
+src/torchturbo/models/weight_converter.py
+  s_62992a92e339c4::t_3bc4359809f978 55-59
+src/torchturbo/models/bailing_hybrid/mtp.py
+  s_62992a92e339c4::t_d269b932a0c1e6 106-111,148,152
+  s_62992a92e339c4::t_10f649d1f647ff 90-105,112-147,149-151,153-157,297
+  s_62992a92e339c4::t_a9bf7dd4213611 89
+tests/unit_tests/models/test_packed_ulysses_distributed.py
+  s_62992a92e339c4::t_1716307334aadb 220-225,227-228,234-238
+  s_62992a92e339c4::t_d269b932a0c1e6 205,226,229-233
+tests/unit_tests/models/bailing_hybrid/test_packed_attention_mask.py
+  s_62992a92e339c4::t_96a25c98be5a64 12,164,198,203-213,215-231
+  s_62992a92e339c4::t_d269b932a0c1e6 214
+  s_62992a92e339c4::t_a81283a90e7b1b 232-233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "2ef123c930d60798fd7b20382c7f4529cd106bfe",
+  "prompts": {},
+  "sessions": {
+    "s_62992a92e339c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ed8-1f91-7251-bde1-3c5f1ba4895b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3bc4359809f978": 45
+  }
+}
