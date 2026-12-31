@@ -1,0 +1,24 @@
+src/torchturbo/models/bailing_hybrid/model.py
+  s_62992a92e339c4::t_efe67d05a64766 1-20,22-23,25-26,28-33,37,44-342,400-402,411
+tests/unit_tests/models/bailing_hybrid/test_packed_attention_mask.py
+  s_62992a92e339c4::t_efe67d05a64766 11-15,119,167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "ed74ac86768bd483c7317350f1921fd00ad0ed53",
+  "prompts": {},
+  "sessions": {
+    "s_62992a92e339c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ed8-1f91-7251-bde1-3c5f1ba4895b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_efe67d05a64766": 60
+  }
+}
