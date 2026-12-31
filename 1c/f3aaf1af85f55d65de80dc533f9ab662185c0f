@@ -1,0 +1,65 @@
+src/torchturbo/adapters/rl/__init__.py
+  s_62992a92e339c4::t_ee8ac6667e636d 3,5,14-16
+src/torchturbo/adapters/rl/mtp.py
+  s_62992a92e339c4::t_a4f3be504ea840 1-27,33-50,52-72
+  s_62992a92e339c4::t_3356932109caa0 30-31
+  s_62992a92e339c4::t_0888e8b0d0daf0 28-29,32,51
+src/torchturbo/adapters/rl/packed.py
+  s_62992a92e339c4::t_a7b28019f7dc33 8-13,97-158
+tests/unit_tests/adapters/rl/test_mtp.py
+  s_62992a92e339c4::t_0888e8b0d0daf0 1-61,67-68,70-77,81-83,87-94,96-113,115,117-121,125-127
+  s_62992a92e339c4::t_3356932109caa0 62-66,69,78-80,84-86,95,114,116,122-124,128-129
+tests/unit_tests/adapters/rl/__init__.py
+  s_62992a92e339c4::t_0888e8b0d0daf0 1
+src/torchturbo/models/bailing_hybrid/model.py
+  s_62992a92e339c4::t_9564bb6bfeace4 21,41,343,399,403-407,409-410,413-414,419
+  s_62992a92e339c4::t_94ae7fb319523c 415-416,418,424
+  s_62992a92e339c4::t_3bc4359809f978 350-364
+  s_62992a92e339c4::t_18d2a8d4938954 40,417,420-422
+  s_62992a92e339c4::t_57ea8569eeb5ac 408,412
+  s_62992a92e339c4::t_1773347ebc6d68 423
+  s_62992a92e339c4::t_efe67d05a64766 1-20,22-23,25-26,28-33,37,44-342,400-402,411
+tests/unit_tests/models/test_packed_ulysses_distributed.py
+  s_62992a92e339c4::t_e8da71bab320cd 7,20-24,26-29,33-34,37-38,168-171,173-204,206-219,239-271,281,283-286,295-298,301
+  s_62992a92e339c4::t_4204c6ed97c2ec 172
+  s_62992a92e339c4::t_1716307334aadb 220-225,227-228,234-238
+  s_62992a92e339c4::t_d269b932a0c1e6 205,226,229-233
+tests/unit_tests/models/bailing_hybrid/fixtures.py
+  s_62992a92e339c4::t_1c0b861c4857ea 1-15
+tests/unit_tests/models/bailing_hybrid/test_packed_attention_mask.py
+  s_62992a92e339c4::t_27dc07d81386fe 16-18,121,169,186-200,202-205,237-269
+  s_62992a92e339c4::t_96a25c98be5a64 201,206-216,218-234
+  s_62992a92e339c4::t_d269b932a0c1e6 217
+  s_62992a92e339c4::t_a81283a90e7b1b 235-236
+  s_62992a92e339c4::t_efe67d05a64766 11-15,119,167
+src/torchturbo/models/bailing_moe_v3_vl/model.py
+  s_62992a92e339c4::t_86b97d581c809b 40-42,98-101,107-109
+  s_62992a92e339c4::t_053267656cf0e7 3,5-6,11,36-39,43-50,92-97,102-106
+tests/unit_tests/models/bailing_moe_v3_vl/test_model.py
+  s_62992a92e339c4::t_470481e86d7cf7 738,764,768-770
+  s_62992a92e339c4::t_c2d1d81047aaba 678-679,729-737,739-763,765-767,771-774
+  s_62992a92e339c4::t_ddc879904e42f7 775-776
+src/torchturbo/engine/backends/fsdp2/checkpoint/weight_saver.py
+  s_62992a92e339c4::t_3bc4359809f978 549-556
+tests/unit_tests/engine/backends/fsdp2/test_weight_saver.py
+  s_62992a92e339c4::t_3bc4359809f978 10,12-14,22,26,33-34,138-139,156-160,162-214
+  s_62992a92e339c4::t_2f9911e25a720d 161
+src/torchturbo/models/weight_converter.py
+  s_62992a92e339c4::t_3bc4359809f978 55-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1cf3aaf1af85f55d65de80dc533f9ab662185c0f",
+  "prompts": {},
+  "sessions": {
+    "s_62992a92e339c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ed8-1f91-7251-bde1-3c5f1ba4895b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "52Lingshan <wlp2340303@163.com>"
+    }
+  }
+}
